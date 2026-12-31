@@ -1,0 +1,49 @@
+:root { color-scheme: dark; --bone: #e9e2d3; --lamp: #e8a95a; --night: #0b0d11; font-family: "Trebuchet MS", "Segoe UI", sans-serif; color: var(--bone); }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: var(--night); }
+canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+#dread, #fur, #down { position: fixed; inset: 0; pointer-events: none; opacity: 0; }
+#dread { background: radial-gradient(ellipse at center, transparent 42%, #050608 100%); }
+#down { background: radial-gradient(ellipse at 50% 60%, transparent 30%, #050608e6 95%); transition: opacity .3s; }
+#fur { background: repeating-conic-gradient(from 0deg at 50% 45%, #2a2521 0 .5deg, transparent .7deg 1.7deg); -webkit-mask: radial-gradient(ellipse at center, transparent 62%, #000 88%); mask: radial-gradient(ellipse at center, transparent 62%, #000 88%); transition: opacity .15s; }
+#hud { position: fixed; inset: 0; pointer-events: none; text-shadow: 0 1px 3px #000; }
+#lives { position: absolute; top: 20px; left: 24px; display: flex; gap: 6px; }
+#lives svg { width: 20px; height: 20px; fill: var(--bone); transition: opacity .8s; }
+#lives svg.gone { opacity: .16; }
+#stats { position: absolute; left: 24px; bottom: 22px; display: grid; gap: 6px; }
+#stats label { display: grid; grid-template-columns: 92px 130px; align-items: center; font-size: 14px; opacity: 0; transition: opacity .6s; }
+#stats label.on { opacity: 1; }
+meter { width: 130px; height: 8px; appearance: none; background: #0008; border: 0; border-radius: 2px; }
+meter::-webkit-meter-bar { background: #0009; border: 0; border-radius: 2px; height: 8px; }
+meter::-webkit-meter-optimum-value { background: var(--bone); }
+[data-stat="fear"] meter::-webkit-meter-optimum-value { background: var(--lamp); }
+meter::-moz-meter-bar { background: var(--bone); }
+#hint, #caption, #prompt { position: absolute; left: 50%; transform: translateX(-50%); margin: 0; text-align: center; width: min(90vw, 620px); }
+#prompt { bottom: 24%; font-size: 18px; font-weight: 700; color: var(--lamp); }
+#hint { bottom: 17%; font-size: 18px; }
+#caption { bottom: 10%; font-size: 16px; font-style: italic; color: #cfc7b6; }
+#screen { position: fixed; inset: 0; display: grid; align-items: end; padding: clamp(24px, 6vw, 80px); overflow: auto; background: linear-gradient(20deg, #0b0d11f2 20%, #0b0d1199 60%, transparent); }
+#screen:empty { display: none; }
+#screen.dark { background: #06070a; }
+#screen.home { background: linear-gradient(20deg, #1c0f05 15%, #3a2210f2 60%, #6b4320e6); animation: settle 2.5s ease-out; }
+@keyframes settle { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { #screen.home { animation: none; } }
+.panel { max-width: 560px; margin-block: auto 0; }
+.panel:has(.settings) { max-width: 900px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); column-gap: 48px; }
+.panel:has(.settings) :is(h1, p, .row) { grid-column: 1 / -1; }
+.settings { align-content: start; }
+h1 { font-size: clamp(40px, 7vw, 84px); line-height: .95; margin: 0 0 14px; letter-spacing: -.02em; text-wrap: balance; }
+.panel p { font-size: 18px; line-height: 1.5; margin: 0 0 20px; max-width: 46ch; }
+.row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+button { font: inherit; font-size: 17px; padding: 11px 20px; color: var(--bone); background: #ffffff14; border: 1px solid #ffffff40; border-radius: 4px; cursor: pointer; }
+button.primary { background: var(--lamp); border-color: var(--lamp); color: #1b1206; font-weight: 700; }
+button:hover { filter: brightness(1.15); }
+:focus-visible { outline: 3px solid var(--lamp); outline-offset: 3px; }
+dl { display: grid; grid-template-columns: auto 1fr; gap: 6px 18px; margin: 0 0 22px; font-size: 16px; }
+dl.credits { grid-template-columns: 11em 1fr; gap: 10px 22px; line-height: 1.45; }
+dt { font-weight: 700; } dd { margin: 0; color: #cfc7b6; }
+.settings { display: grid; gap: 12px; font-size: 16px; }
+.settings label { display: grid; grid-template-columns: 150px 200px; align-items: center; }
+.settings input { accent-color: var(--lamp); }
+#lineup { position: fixed; left: 0; right: 0; bottom: 24px; margin: 0; text-align: center; font-size: 16px; text-shadow: 0 1px 3px #000; white-space: pre-wrap; }

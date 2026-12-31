@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>The Cat Distribution System: Homebound</title>
+<link rel="icon" href="data:," />
+<link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+<canvas id="view" aria-label="First-person view of a kitten in an alley"></canvas>
+<div id="fur" aria-hidden="true"></div>
+<div id="dread" aria-hidden="true"></div>
+<div id="down" aria-hidden="true"></div>
+<div id="hud" hidden>
+  <div id="lives" role="img"></div>
+  <div id="stats">
+    <label data-stat="energy">Energy<meter min="0" max="100"></meter></label>
+    <label data-stat="fear">Fear<meter min="0" max="100"></meter></label>
+    <label data-stat="condition">Condition<meter min="0" max="100"></meter></label>
+    <label data-stat="nourishment">Nourishment<meter min="0" max="100"></meter></label>
+  </div>
+  <p id="prompt"></p>
+  <p id="hint"></p>
+  <p id="caption" aria-live="polite"></p>
+</div>
+<main id="screen"></main>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>
