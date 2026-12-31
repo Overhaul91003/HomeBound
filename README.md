@@ -91,7 +91,7 @@ Thank you to everyone who shares their work for free. Every file, with its sourc
 
 **Other sounds** (CC0 or public domain): HaelDB, qubodup, AntumDeluge, Kerzoven, Zabuhailo, Mysid, admin_phpbb, rubberduck, mujtaba-io, GGBotNet, 15HPanska_Ruttner_Jan, IgnasD, Kresiek The Furry, TinyWorlds and bart.
 
-**Made with** [Three.js](https://threejs.org), [Rapier](https://rapier.rs), [TypeScript](https://www.typescriptlang.org) and [Vite](https://vite.dev). Idea and design by [Overhaul91003](https://github.com/Overhaul91003), built with [Claude Code](https://claude.com/claude-code).
+**Made with** [Three.js](https://threejs.org), [Rapier](https://rapier.rs), [TypeScript](https://www.typescriptlang.org) and [Vite](https://vite.dev). Idea and design by [Aditya](https://github.com/Overhaul91003), built with [Claude Code](https://claude.com/claude-code).
 
 ## Run it on your own computer
 
@@ -105,3 +105,9 @@ npm run dev
 ```
 
 Then open the address it prints. `npm test` runs the tests, and `npm run build` makes the version that goes online.
+
+## Licence
+
+The game's own code is under the [MIT licence](LICENSE), © 2026 Aditya. You may use, change and share it as long as you keep that notice.
+
+The models, surfaces and sounds made by other people keep their own licences, listed in [`docs/assets.md`](docs/assets.md). If you reuse the CC BY sounds, you must credit their creators too.

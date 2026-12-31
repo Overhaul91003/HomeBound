@@ -172,7 +172,7 @@ The user: alley and back lots are good; the road and the street of houses were t
 - Jump ahead: `?area=lots`, `?area=road`, `?area=houses`, `?area=gardens`, `?area=house` (past the last gate, to see the ending; add `&friend` to have saved the other kitten). Other dogs in the alley: `?dog=small`, `?dog=big`. All dogs: `?dogs`. Trials keep separate saves.
 - `npx vitest run` (154 tests in 39 files, 70 to 90 s; close the game page first or the long ones can time out), `npm run build`.
 - `src/sim` is game logic without graphics; `src/view` draws and plays sound; `src/main.ts` joins them. Yaw 0 faces −Z, the way the kitten travels.
-- Code: https://github.com/Overhaul91003/HomeBound (public), branch `main`. Live game: https://homebound-psi.vercel.app (Vercel project `homebound`).
+- Code: https://github.com/Overhaul91003/HomeBound (public), branch `main`. Own code is MIT, © 2026 Aditya; other people's assets keep their own licences. Live game: https://homebound-psi.vercel.app (Vercel project `homebound`).
 - Commit, push or deploy only when asked. A push doesn't update the live game: run `npx vercel@latest deploy --prod --yes`. `.env.local` holds a Vercel token and must never be committed.
 
 ## Known problems and gaps
