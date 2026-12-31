@@ -66,7 +66,7 @@ After D: settings, browser checks, credits, release.
 | 8. Ending | Ninth-life-lost screen and text; rare stranger ending (2% of runs, as a text screen); trust scene, being carried in, closing texts, adoption screen; the saved kitten in the basket and in the closing text | |
 | 9. Look and sound | Dressed areas, dog, car and people models, recorded directional sound, city background, rain, thunder and lightning | Mix judged by ear, better paws, kitten shadow |
 | 10. Technology | Types, tests, 60 fps at 1080p on the user's laptop, about 17 MB, captions, lightning-flash option, look speed, camera movement, volume, WebGL message | Low quality setting, remappable keys, Firefox, Edge and Safari checks |
-| 11. Build order | Steps 1 to 3; step 4 apart from final sound; step 5 | Polish, about screen, free hosting |
+| 11. Build order | Steps 1 to 3; step 4 apart from judging the sound by ear; step 5; free hosting on Vercel | Polish, about screen |
 
 ## The user's original brief
 
@@ -171,7 +171,8 @@ The user: alley and back lots are good; the road and the street of houses were t
 - Jump ahead: `?area=lots`, `?area=road`, `?area=houses`, `?area=gardens`, `?area=house` (past the last gate, to see the ending; add `&friend` to have saved the other kitten). Other dogs in the alley: `?dog=small`, `?dog=big`. All dogs: `?dogs`. Trials keep separate saves.
 - `npx vitest run` (154 tests in 39 files, 70 to 90 s; close the game page first or the long ones can time out), `npm run build`.
 - `src/sim` is game logic without graphics; `src/view` draws and plays sound; `src/main.ts` joins them. Yaw 0 faces −Z, the way the kitten travels.
-- Git repository, branch `main`. Commit, push or deploy only when asked.
+- Code: https://github.com/Overhaul91003/HomeBound (public), branch `main`. Live game: https://homebound-psi.vercel.app (Vercel project `homebound`).
+- Commit, push or deploy only when asked. A push doesn't update the live game: run `npx vercel@latest deploy --prod --yes`. `.env.local` holds a Vercel token and must never be committed.
 
 ## Known problems and gaps
 
