@@ -7,6 +7,7 @@ Last updated: 2026-12-31.
 - `docs/Game_Design.original.md`: what the user first wrote. Never edit it.
 - `src/config.ts`: every live number.
 - `docs/assets.md`: licence register.
+- `README.md`: the public front page on GitHub. Keep its "made" and "left to do" lists in step with this file, and its credits with `docs/assets.md`.
 
 ## Where we are
 
